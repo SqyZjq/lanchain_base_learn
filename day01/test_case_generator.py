@@ -17,15 +17,15 @@ def generate_test_cases(feature_description: str):
     
     prompt = f"""你是一名资深的测试工程师，请根据以下功能描述生成测试用例。
 
-功能描述：
-{feature_description}
+            功能描述：
+            {feature_description}
 
-要求：
-1. 生成3-5个测试用例
-2. 每个测试用例包含：测试点、测试步骤、预期结果
-3. 使用 Markdown 格式输出
-4. 考虑正常场景和异常场景
-"""
+            要求：
+            1. 生成3-5个测试用例
+            2. 每个测试用例包含：测试点、测试步骤、预期结果
+            3. 使用 Markdown 格式输出
+            4. 考虑正常场景和异常场景
+            """
     
     response = model.invoke(prompt)
     return response.content
