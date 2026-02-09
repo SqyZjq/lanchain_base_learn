@@ -1,0 +1,14 @@
+# Swagger/OpenAPI 解析和验证
+prance==25.4.8
+openapi-spec-validator==0.7.2
+
+# Web 框架
+streamlit==1.52.2
+
+# LangChain 相关
+langchain==1.2.3
+python-dotenv==1.2.1
+
+# 基础依赖
+pyyaml==6.0.3
+requests==2.32.5
