@@ -19,7 +19,7 @@ async def main():
     
     # 1、创建 TestTools MCP 连接
     print("\n[步骤 1] 连接 TestTools MCP 服务器...")
-    python_path = r"D:\software\miniconda3\envs\langchain-learn\python.exe"
+    python_path = r"/Users/shiqiyuan/miniconda3/envs/langchain/bin/python"
     connection = StdioConnection(
         command=python_path,
         args=["day05/8.test_mcp_server.py"]

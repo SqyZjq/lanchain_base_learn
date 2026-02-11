@@ -5,14 +5,17 @@ from langchain.agents import create_agent
 from langchain.chat_models import init_chat_model
 from dotenv import load_dotenv
 import asyncio
+import sys
+from pathlib import Path
 
 load_dotenv()
 
 async def main():
-    # 1、创建 MCP 连接
+    # 1、创建 MCP 连接（使用当前环境的 Python，可跨平台）
+    server_script = Path(__file__).with_name("8.test_mcp_server.py")
     connection = StdioConnection(
-        command=r"D:\software\miniconda3\envs\langchain-lemon\python.exe",
-        args=["day05/8.test_mcp_server.py"]
+        command=sys.executable,
+        args=[str(server_script)],
     )
     connection["transport"] = "stdio"
     
