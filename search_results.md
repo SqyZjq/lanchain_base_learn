@@ -1,0 +1,318 @@
+- generic [active] [ref=e1]:
+  - heading "Accessibility Links" [level=1] [ref=e2]
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]
+      - link "Accessibility help" [ref=e4] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en
+      - link "Accessibility feedback" [ref=e5] [cursor=pointer]
+  - generic [ref=e10]:
+    - search [ref=e11]:
+      - generic [ref=e13]:
+        - generic:
+          - generic:
+            - img
+        - link "Ice Hockey 2026" [ref=e15] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&ictx=2&sa=X&ved=0ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQPQgL
+          - img "Ice Hockey 2026" [ref=e16]
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - combobox "Search" [ref=e21]: 柠檬班 柠檬班
+            - generic [ref=e22]:
+              - button "Clear" [ref=e24] [cursor=pointer]:
+                - img [ref=e26]
+              - generic [ref=e29]:
+                - button "Search by voice" [ref=e30] [cursor=pointer]:
+                  - img [ref=e31]
+                - button "Search by image" [ref=e33] [cursor=pointer]:
+                  - img [ref=e34]
+          - button "Search" [ref=e36] [cursor=pointer]:
+            - img [ref=e39]
+    - generic [ref=e41]:
+      - button "Settings" [ref=e43] [cursor=pointer]:
+        - img [ref=e46]
+      - generic [ref=e49]:
+        - button "Google apps" [ref=e51] [cursor=pointer]:
+          - img [ref=e52]
+        - link "Sign in" [ref=e56] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3D%25E6%259F%25A0%25E6%25AA%25AC%25E7%258F%25AD%26sca_esv%3D04aa8d85dd72ea04%26source%3Dhp%26ei%3D6UONafSgFYvMkPIP7ra4mAM%26iflsig%3DAFdpzrgAAAAAaY1R-Tlg6fhlcNfx0WUU5uWu50x5jzPP%26ved%3D0ahUKEwi0uf3L_NKSAxULJkQIHW4bDjMQ4dUDCCg%26oq%3D%25E6%259F%25A0%25E6%25AA%25AC%25E7%258F%25AD%26gs_lp%3DEgdnd3Mtd2l6Ignmn6Dmqqznj60yBRAAGIAEMgUQABjvBTIFEAAY7wUyCBAAGIAEGKIEMgUQABjvBTIIEAAYgAQYogRIzT1QAFgAcAB4AJABAJgBmAKgAZgCqgEDMi0xuAEMyAEA-AEBmAIBoAKeApgDAJIHAzItMaAH7gGyBwMyLTG4B54CwgcDMi0xyAcEgAgA%26sclient%3Dgws-wiz%26sei%3DAkSNab_qH5Wt0PEPoM7xyAE&ec=futura_srp_og_si_72236_p
+  - generic [ref=e58]:
+    - generic [ref=e63]:
+      - heading "Filters and Topics" [level=1] [ref=e64]
+      - navigation [ref=e65]:
+        - generic [ref=e69]:
+          - list [ref=e70]:
+            - listitem [ref=e71]:
+              - link "AI Mode" [ref=e74] [cursor=pointer]:
+                - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&udm=50&source=hp&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKp9lEhFAN_4ain3HSNQWw-mMGVXS0bCMe2eDZOQ2MOTwnRdx8cTjotWVyC2QMTVww_YBFX02fOeR-h4YTkfXLtUtUELFTa3HDSmwdA5uYP-pFE0WzBU12FTLbt7erQJRbxOcFfl4vf7Lo5UoDqNiOhluHNs2TsZuCRZh6HGSyxEY2x7zQWXbHCK4dnUi0OLlHOv2SZYg&aep=1&ntc=1&sa=X&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ2J8OegQIGRAE
+                - generic [ref=e77]: AI Mode
+            - listitem [ref=e78]:
+              - link "All" [disabled] [ref=e79]:
+                - generic [ref=e81]: All
+            - listitem [ref=e82]:
+              - link "Shopping" [ref=e83] [cursor=pointer]:
+                - /url: /search?sca_esv=04aa8d85dd72ea04&udm=28&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKp9lEhFAN_4ain3HSNQWw-mMGVXS0bCMe2eDZOQ2MOTwnRdx8cTjotWVyC2QMTVww_YBFX02fOeR-h4YTkfXLtUtUELFTa3HDSmwdA5uYP-pFE0WzBU12FTLbt7erQJRbxOcFfl4vf7Lo5UoDqNiOhluHNs2TsZuCRZh6HGSyxEY2x7zQWXbHCK4dnUi0OLlHOv2SZYg&q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&ved=1t:220175&ictx=111
+                - generic [ref=e85]: Shopping
+            - listitem [ref=e86]:
+              - link "Images" [ref=e87] [cursor=pointer]:
+                - /url: /search?sca_esv=04aa8d85dd72ea04&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKp9lEhFAN_4ain3HSNQWw-mMGVXS0bCMe2eDZOQ2MOTwnRdx8cTjotWVyC2QMTVww_YBFX02fOeR-h4YTkfXLtUtUELFTa3HDSmwdA5uYP-pFE0WzBU12FTLbt7erQJRbxOcFfl4vf7Lo5UoDqNiOhluHNs2TsZuCRZh6HGSyxEY2x7zQWXbHCK4dnUi0OLlHOv2SZYg&q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sa=X&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQtKgLegQIHRAB
+                - generic [ref=e89]: Images
+            - listitem [ref=e90]:
+              - link "Videos" [ref=e91] [cursor=pointer]:
+                - /url: /search?sca_esv=04aa8d85dd72ea04&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKp9lEhFAN_4ain3HSNQWw-mMGVXS0bCMe2eDZOQ2MOTwnRdx8cTjotWVyC2QMTVww_YBFX02fOeR-h4YTkfXLtUtUELFTa3HDSmwdA5uYP-pFE0WzBU12FTLbt7erQJRbxOcFfl4vf7Lo5UoDqNiOhluHNs2TsZuCRZh6HGSyxEY2x7zQWXbHCK4dnUi0OLlHOv2SZYg&q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sa=X&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQtKgLegQIHBAB
+                - generic [ref=e93]: Videos
+            - listitem [ref=e94]:
+              - link "News" [ref=e95] [cursor=pointer]:
+                - /url: /search?sca_esv=04aa8d85dd72ea04&q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKp9lEhFAN_4ain3HSNQWw-mMGVXS0bCMe2eDZOQ2MOTwnRdx8cTjotWVyC2QMTVww_YBFX02fOeR-h4YTkfXLtUtUELFTa3HDSmwdA5uYP-pFE0WzBU12FTLbt7erQJRbxOcFfl4vf7Lo5UoDqNiOhluHNs2TsZuCRZh6HGSyxEY2x7zQWXbHCK4dnUi0OLlHOv2SZYg&sa=X&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ0pQJegQIGhAB
+                - generic [ref=e97]: News
+            - listitem [ref=e98]:
+              - link "Short videos" [ref=e99] [cursor=pointer]:
+                - /url: /search?sca_esv=04aa8d85dd72ea04&udm=39&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKp9lEhFAN_4ain3HSNQWw-mMGVXS0bCMe2eDZOQ2MOTwnRdx8cTjotWVyC2QMTVww_YBFX02fOeR-h4YTkfXLtUtUELFTa3HDSmwdA5uYP-pFE0WzBU12FTLbt7erQJRbxOcFfl4vf7Lo5UoDqNiOhluHNs2TsZuCRZh6HGSyxEY2x7zQWXbHCK4dnUi0OLlHOv2SZYg&q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sa=X&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQs6gLegQIHhAB
+                - generic [ref=e101]: Short videos
+            - listitem [ref=e102]:
+              - button "More filters" [ref=e103] [cursor=pointer]:
+                - generic "More filters" [ref=e104]:
+                  - generic [ref=e105]:
+                    - generic [ref=e106]: More
+                    - img [ref=e108]
+          - button "Tools" [ref=e111] [cursor=pointer]:
+            - generic [ref=e113]:
+              - generic [ref=e114]: Tools
+              - img [ref=e116]
+    - main [ref=e124]:
+      - generic [ref=e127]:
+        - heading "Search Results" [level=1] [ref=e128]
+        - generic [ref=e129]:
+          - generic [ref=e132]:
+            - heading "Web Result with Site Links" [level=2] [ref=e133]
+            - generic [ref=e134]:
+              - generic [ref=e138]:
+                - generic [ref=e140]:
+                  - link "软件测试面试题-柠檬班-自动化测试-软件测试培训-自学官网 柠檬班 http://www.lemonban.com" [ref=e142] [cursor=pointer]:
+                    - /url: http://www.lemonban.com/
+                    - heading "软件测试面试题-柠檬班-自动化测试-软件测试培训-自学官网" [level=3] [ref=e143]
+                    - generic [ref=e148]:
+                      - generic [ref=e150]: 柠檬班
+                      - generic [ref=e152]: http://www.lemonban.com
+                  - generic [ref=e153]:
+                    - generic [ref=e154]: ·
+                    - link "Translate this page" [ref=e155] [cursor=pointer]:
+                      - /url: http://www.lemonban.com/
+                  - button "About this result" [ref=e156] [cursor=pointer]:
+                    - img [ref=e159]
+                - generic [ref=e163]:
+                  - emphasis [ref=e164]: 柠檬班
+                  - text: 是全国领先的在线软件测试培训机构，坚持“创新教学、用心教学、专业实用”的教学理念，提供功能测试、性能测试、自动化测试、测试开发等领域构筑“针对性”的教学优势 ...
+              - group "Personalized recommendations based on your history" [ref=e165]:
+                - rowgroup [ref=e166]:
+                  - row "课程列表 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ..." [ref=e167]:
+                    - cell "课程列表 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ..." [ref=e168]:
+                      - generic [ref=e173]:
+                        - heading "课程列表" [level=3] [ref=e174]:
+                          - link "课程列表" [ref=e175] [cursor=pointer]:
+                            - /url: http://www.lemonban.com/front/showcoulist
+                            - text: 课程列表
+                        - generic [ref=e178]: 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ...
+                  - row "自动化测试 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ..." [ref=e179]:
+                    - cell "自动化测试 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ..." [ref=e180]:
+                      - generic [ref=e185]:
+                        - heading "自动化测试" [level=3] [ref=e186]:
+                          - link "自动化测试" [ref=e187] [cursor=pointer]:
+                            - /url: http://www.lemonban.com/front/articleinfo/1238
+                            - text: 自动化测试
+                        - generic [ref=e190]: 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ...
+                  - row "题库APP - 柠檬班 “柠檬班”刷题小程序和刷题网站，是目前市面上少有的专门针对“软件 ..." [ref=e191]:
+                    - cell "题库APP - 柠檬班 “柠檬班”刷题小程序和刷题网站，是目前市面上少有的专门针对“软件 ..." [ref=e192]:
+                      - generic [ref=e197]:
+                        - heading "题库APP - 柠檬班" [level=3] [ref=e198]:
+                          - link "题库APP - 柠檬班" [ref=e199] [cursor=pointer]:
+                            - /url: http://www.lemonban.com/tk/download/app.html
+                            - text: 题库APP - 柠檬班
+                        - generic [ref=e202]: “柠檬班”刷题小程序和刷题网站，是目前市面上少有的专门针对“软件 ...
+                  - row "讲师详情 柠檬班创始人，湖南大学2020级EMBA高级工商管理硕士。10年工 ..." [ref=e203]:
+                    - cell "讲师详情 柠檬班创始人，湖南大学2020级EMBA高级工商管理硕士。10年工 ..." [ref=e204]:
+                      - generic [ref=e209]:
+                        - heading "讲师详情" [level=3] [ref=e210]:
+                          - link "讲师详情" [ref=e211] [cursor=pointer]:
+                            - /url: http://www.lemonban.com/front/teacher/75
+                            - text: 讲师详情
+                        - generic [ref=e214]: 柠檬班创始人，湖南大学2020级EMBA高级工商管理硕士。10年工 ...
+                  - row "柠檬班各vip课免费试听详情 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ..." [ref=e215]:
+                    - cell "柠檬班各vip课免费试听详情 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ..." [ref=e216]:
+                      - generic [ref=e221]:
+                        - heading "柠檬班各vip课免费试听详情" [level=3] [ref=e222]:
+                          - link "柠檬班各vip课免费试听详情" [ref=e223] [cursor=pointer]:
+                            - /url: http://www.lemonban.com/front/couinfo/229
+                            - text: 柠檬班各vip课免费试听详情
+                        - generic [ref=e226]: 柠檬班是全国领先的在线软件测试培训机构，坚持“创新教学、用心教 ...
+                  - row "More results from lemonban.com »" [ref=e228]:
+                    - cell "More results from lemonban.com »" [ref=e229]:
+                      - link "More results from lemonban.com »" [ref=e231] [cursor=pointer]:
+                        - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD+site:lemonban.com&sca_esv=04aa8d85dd72ea04&sa=X&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQrAN6BAgLEAE
+          - generic [ref=e232]:
+            - generic [ref=e236]:
+              - generic [ref=e239]:
+                - link "柠檬班- Download and install on Windows Microsoft Store https://apps.microsoft.com › detail" [ref=e241] [cursor=pointer]:
+                  - /url: https://apps.microsoft.com/detail/xp9m0194k5vthr?hl=en-US&gl=CN
+                  - heading "柠檬班- Download and install on Windows" [level=3] [ref=e242]
+                  - generic [ref=e247]:
+                    - generic [ref=e249]: Microsoft Store
+                    - generic [ref=e251]: https://apps.microsoft.com › detail
+                - generic [ref=e252]:
+                  - generic [ref=e253]: ·
+                  - link "Translate this page" [ref=e254] [cursor=pointer]:
+                    - /url: https://apps.microsoft.com/detail/xp9m0194k5vthr?hl=en-US&gl=CN
+                - button "About this result" [ref=e255] [cursor=pointer]:
+                  - img [ref=e258]
+              - generic [ref=e261]:
+                - generic [ref=e262]:
+                  - text: “
+                  - emphasis [ref=e263]: 柠檬班
+                  - text: ”是一款专门针对软件测试人员提供的学习类app，包含了刷题、看学习视频、社区互动等功能，其中题库里的题目大部分是我们学员在企业面试后搜集整理的，还有一些是我们从 ...
+                - link "Read more" [ref=e264] [cursor=pointer]:
+                  - /url: https://apps.microsoft.com/detail/xp9m0194k5vthr?hl=en-US&gl=CN#:~:text=%E2%80%9C%E6%9F%A0%E6%AA%AC%E7%8F%AD%E2%80%9D%E6%98%AF%E4%B8%80%E6%AC%BE%E4%B8%93%E9%97%A8%E9%92%88%E5%AF%B9%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E4%BA%BA%E5%91%98%E6%8F%90%E4%BE%9B%E7%9A%84%E5%AD%A6%E4%B9%A0%E7%B1%BBapp%EF%BC%8C%E5%8C%85%E5%90%AB%E4%BA%86%E5%88%B7%E9%A2%98%E3%80%81%E7%9C%8B%E5%AD%A6%E4%B9%A0%E8%A7%86%E9%A2%91%E3%80%81%E7%A4%BE%E5%8C%BA%E4%BA%92%E5%8A%A8%E7%AD%89%E5%8A%9F%E8%83%BD%EF%BC%8C%E5%85%B6%E4%B8%AD%E9%A2%98%E5%BA%93%E9%87%8C%E7%9A%84%E9%A2%98%E7%9B%AE%E5%A4%A7%E9%83%A8%E5%88%86%E6%98%AF%E6%88%91%E4%BB%AC%E5%AD%A6%E5%91%98%E5%9C%A8%E4%BC%81%E4%B8%9A%E9%9D%A2%E8%AF%95%E5%90%8E%E6%90%9C%E9%9B%86%E6%95%B4%E7%90%86%E7%9A%84%EF%BC%8C%E8%BF%98%E6%9C%89%E4%B8%80%E4%BA%9B%E6%98%AF%E6%88%91%E4%BB%AC%E4%BB%8E%E7%BD%91%E4%B8%8A%E6%90%9C%E9%9B%86%E7%9A%84%E6%9C%89%E5%85%B7%E5%A4%87%E4%BB%A3%E8%A1%A8%E6%80%A7%E7%9A%84%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E9%9D%A2%E8%AF%95%E9%A2%98%EF%BC%8C%E6%88%91%E4%BB%AC%E7%9A%84%E8%AE%B2%E5%B8%88%E6%95%B4%E7%90%86%E5%A5%BD%E7%AD%94%E6%A1%88%EF%BC%8C%E6%8C%89%E7%85%A7%E5%88%86%E7%B1%BB%E5%AF%BC%E5%85%A5%E4%BA%86app%E3%80%82%E5%AD%A6%E4%B9%A0%E7%B1%BB%E8%A7%86%E9%A2%91%E4%B9%9F%E5%BE%88%E4%B8%B0%E5%AF%8C%EF%BC%8C%E8%A6%86%E7%9B%96%E4%BA%86%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95%E3%80%81%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95%E3%80%81%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91%E3%80%81%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E3%80%81%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%B5%8B%E8%AF%95%E3%80%81%E5%AE%89%E5%85%A8%E6%B5%8B%E8%AF%95%E3%80%81%E7%AE%A1%E7%90%86%E7%B1%BB%E7%AD%89%E5%A4%9A%E4%B8%AA%E6%B5%8B%E8%AF%95%E9%A2%86%E5%9F%9F%EF%BC%8C%E8%BF%99%E4%BA%9B%E8%A7%86%E9%A2%91%E4%B9%9F%E9%83%BD%E6%98%AF%E6%88%91%E4%BB%AC%E8%AE%B2%E5%B8%88%E7%B2%BE%E5%BF%83%E5%BD%95%E5%88%B6%E4%B8%8A%E4%BC%A0%E4%B8%8A%E5%8E%BB%E7%9A%84%E3%80%82%E6%AD%A4%E5%A4%96%EF%BC%8C%E8%BF%99%E6%AC%BEapp%E8%BF%98%E8%AE%BE%E7%BD%AE%E6%9C%89%E4%BA%92%E5%8A%A8%E4%B8%93%E5%8C%BA%EF%BC%8C%E6%98%AF%E4%B8%80%E4%B8%AA%E7%B1%BB%E4%BC%BC%E4%BA%8E%E6%9C%8B%E5%8F%8B%E5%9C%88%E7%9A%84%E5%8A%9F%E8%83%BD%EF%BC%8C%E5%A4%A7%E5%AE%B6%E5%8F%AF%E4%BB%A5%E5%8F%AF%E4%BB%A5%E5%9C%A8%E4%B8%8A%E9%9D%A2%E5%88%86%E4%BA%AB%E5%8A%A8%E6%80%81%EF%BC%8C%E7%82%B9%E8%B5%9E%E8%AF%84%E8%AE%BA%E3%80%82%E7%9B%AE%E5%89%8D%E8%BF%99%E6%AC%BE%E5%AD%A6%E4%B9%A0app%E6%8B%A5%E6%9C%89%E4%BA%A7%E4%B8%8D%E5%A4%9A10000%E9%81%93%E9%9D%A2%E8%AF%95%E9%A2%98%E7%9A%84%E9%A2%98%E5%BA%93%EF%BC%8C%E8%BF%98%E6%9C%89%E5%B7%AE%E4%B8%8D%E5%A4%9A1%E4%B8%AAT%E7%9A%84%E4%BC%98%E8%B4%A8%E5%AD%A6%E4%B9%A0%E8%A7%86%E9%A2%91%E3%80%82%E6%98%AF%E4%B8%80%E4%B8%AA%E9%80%82%E5%90%88%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E5%90%84%E4%B8%AA%E8%81%8C%E4%B8%9A%E9%98%B6%E6%AE%B5%E4%BA%BA%E5%91%98%E5%AD%A6%E4%B9%A0%E3%80%81%E7%BB%83%E4%B9%A0%E7%9A%84%E4%B8%80%E7%AB%99%E5%BC%8F%E5%B9%B3%E5%8F%B0%E3%80%82
+            - generic [ref=e268]:
+              - generic [ref=e271]:
+                - link "柠檬班_百度百科 百度百科 https://baike.baidu.com › item" [ref=e273] [cursor=pointer]:
+                  - /url: https://baike.baidu.com/item/%E6%9F%A0%E6%AA%AC%E7%8F%AD/24229502
+                  - heading "柠檬班_百度百科" [level=3] [ref=e274]
+                  - generic [ref=e279]:
+                    - generic [ref=e281]: 百度百科
+                    - generic [ref=e283]: https://baike.baidu.com › item
+                - generic [ref=e284]:
+                  - generic [ref=e285]: ·
+                  - link "Translate this page" [ref=e286] [cursor=pointer]:
+                    - /url: https://baike.baidu.com/item/%E6%9F%A0%E6%AA%AC%E7%8F%AD/24229502
+                - button "About this result" [ref=e287] [cursor=pointer]:
+                  - img [ref=e290]
+              - generic [ref=e293]:
+                - generic [ref=e294]:
+                  - emphasis [ref=e295]: 柠檬班
+                  - text: 是湖南省零檬信息技术有限公司旗下在线教育品牌，成立于2015年，总部位于长沙市岳麓区，专注软件测试领域在线培训，涵盖自动化测试、性能测试、安全测试等课程体系，拥有 ...
+                - link "Read more" [ref=e296] [cursor=pointer]:
+                  - /url: https://baike.baidu.com/item/%E6%9F%A0%E6%AA%AC%E7%8F%AD/24229502#:~:text=%E5%BF%AB%E9%80%9F%E5%AF%BC%E8%88%AA
+            - generic [ref=e300]:
+              - generic [ref=e303]:
+                - link "柠檬班- 课程 网易云课堂 https://study.163.com › course" [ref=e305] [cursor=pointer]:
+                  - /url: https://study.163.com/provider/1017527002/course.htm
+                  - heading "柠檬班- 课程" [level=3] [ref=e306]
+                  - generic [ref=e311]:
+                    - generic [ref=e313]: 网易云课堂
+                    - generic [ref=e315]: https://study.163.com › course
+                - generic [ref=e316]:
+                  - generic [ref=e317]: ·
+                  - link "Translate this page" [ref=e318] [cursor=pointer]:
+                    - /url: https://study.163.com/provider/1017527002/course.htm
+                - button "About this result" [ref=e319] [cursor=pointer]:
+                  - img [ref=e322]
+              - generic [ref=e325]:
+                - generic [ref=e326]:
+                  - emphasis [ref=e327]: 湖南省零檬信息技术有限公司
+                  - text: . 服务咨询. 主页; 课程; 讲师; 关于我. 随到随学. 最热 - 最新. 课程图片. 老师参与. 自研 严选 软件测试从0到实战课程.
+                - link "Read more" [ref=e328] [cursor=pointer]:
+                  - /url: https://study.163.com/provider/1017527002/course.htm#:~:text=%E6%B9%96%E5%8D%97%E7%9C%81%E9%9B%B6%E6%AA%AC%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8,%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E4%BB%8E0%E5%88%B0%E5%AE%9E%E6%88%98%E8%AF%BE%E7%A8%8B
+            - generic [ref=e332]:
+              - generic [ref=e335]:
+                - link "关于- 柠檬班软件测试 知乎专栏 https://zhuanlan.zhihu.com › about" [ref=e337] [cursor=pointer]:
+                  - /url: https://zhuanlan.zhihu.com/c_1046726971622486016/about
+                  - heading "关于- 柠檬班软件测试" [level=3] [ref=e338]
+                  - generic [ref=e343]:
+                    - generic [ref=e345]: 知乎专栏
+                    - generic [ref=e347]: https://zhuanlan.zhihu.com › about
+                - generic [ref=e348]:
+                  - generic [ref=e349]: ·
+                  - link "Translate this page" [ref=e350] [cursor=pointer]:
+                    - /url: https://zhuanlan.zhihu.com/c_1046726971622486016/about
+                - button "About this result" [ref=e351] [cursor=pointer]:
+                  - img [ref=e354]
+              - generic [ref=e357]:
+                - generic [ref=e358]:
+                  - emphasis [ref=e359]: 柠檬班
+                  - text: 软件测试涵盖从小白到高级测试架构师等需要提升的所有课程。如：全程班、Python自动化、Java自动化、高级性能测试、测试管理课程、测试开发课程、ISTQB测试考证 ...
+                - link "Read more" [ref=e360] [cursor=pointer]:
+                  - /url: https://zhuanlan.zhihu.com/c_1046726971622486016/about#:~:text=%E6%9F%A0%E6%AA%AC%E7%8F%AD%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E6%B6%B5%E7%9B%96%E4%BB%8E%E5%B0%8F%E7%99%BD%E5%88%B0%E9%AB%98%E7%BA%A7%E6%B5%8B%E8%AF%95%E6%9E%B6%E6%9E%84%E5%B8%88%E7%AD%89%E9%9C%80%E8%A6%81%E6%8F%90%E5%8D%87%E7%9A%84%E6%89%80%E6%9C%89%E8%AF%BE%E7%A8%8B%E3%80%82%E5%A6%82%EF%BC%9A%E5%85%A8%E7%A8%8B%E7%8F%AD%E3%80%81Python%E8%87%AA%E5%8A%A8%E5%8C%96%E3%80%81Java%E8%87%AA%E5%8A%A8%E5%8C%96%E3%80%81%E9%AB%98%E7%BA%A7%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E3%80%81%E6%B5%8B%E8%AF%95%E7%AE%A1%E7%90%86%E8%AF%BE%E7%A8%8B%E3%80%81%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91%E8%AF%BE%E7%A8%8B%E3%80%81ISTQB%E6%B5%8B%E8%AF%95%E8%80%83%E8%AF%81%E8%AF%BE%E7%A8%8B%E7%AD%89%E7%AD%89%E3%80%82
+            - generic [ref=e364]:
+              - generic [ref=e367]:
+                - link "软件测试新手入门到实战精品课程【柠檬班 ... 爱奇艺 https://m.iqiyi.com › ..." [ref=e369] [cursor=pointer]:
+                  - /url: https://m.iqiyi.com/v_19rrz7i2ic.html
+                  - heading "软件测试新手入门到实战精品课程【柠檬班 ..." [level=3] [ref=e370]
+                  - generic [ref=e375]:
+                    - generic [ref=e377]: 爱奇艺
+                    - generic [ref=e379]: https://m.iqiyi.com › ...
+                - generic [ref=e380]:
+                  - generic [ref=e381]: ·
+                  - link "Translate this page" [ref=e382] [cursor=pointer]:
+                    - /url: https://m.iqiyi.com/v_19rrz7i2ic.html
+                - button "About this result" [ref=e383] [cursor=pointer]:
+                  - img [ref=e386]
+              - generic [ref=e389]:
+                - text: "第1集: 职业发展 · 第2集: 非计算机专业适合学吗？ · 第3集: 需要具备的技能 · 第4集: 如何自己寻找解决方案 · 第5集: 学习的较佳方法 · 第6集: 什么是软件测试 · 第7集: 软件测试 ..."
+                - link "Read more" [ref=e390] [cursor=pointer]:
+                  - /url: https://m.iqiyi.com/v_19rrz7i2ic.html#:~:text=%E7%AC%AC3%E9%9B%86%3A%20%E9%9C%80%E8%A6%81%E5%85%B7%E5%A4%87%E7%9A%84%E6%8A%80%E8%83%BD&text=%E7%AC%AC3%E9%9B%86%3A%20%E9%9C%80%E8%A6%81%E5%85%B7%E5%A4%87%E7%9A%84%E6%8A%80%E8%83%BD&text=%E7%AC%AC3%E9%9B%86%3A%20%E9%9C%80%E8%A6%81%E5%85%B7%E5%A4%87%E7%9A%84%E6%8A%80%E8%83%BD&text=%E7%AC%AC4%E9%9B%86%3A%20%E5%A6%82%E4%BD%95%E8%87%AA%E5%B7%B1%E5%AF%BB%E6%89%BE%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88&text=%E7%AC%AC5%E9%9B%86%3A%20%E5%AD%A6%E4%B9%A0%E7%9A%84%E8%BE%83%E4%BD%B3%E6%96%B9%E6%B3%95&text=%E8%AE%B2%E5%B8%88&text=%E8%AE%B2%E5%B8%88
+            - generic [ref=e394]:
+              - generic [ref=e397]:
+                - link "从未如此简单，零基础小白轻松快速入门软件测试【柠檬班 ... 51CTO学堂 https://edu.51cto.com › course" [ref=e399] [cursor=pointer]:
+                  - /url: https://edu.51cto.com/course/16095.html
+                  - heading "从未如此简单，零基础小白轻松快速入门软件测试【柠檬班 ..." [level=3] [ref=e400]
+                  - generic [ref=e405]:
+                    - generic [ref=e407]: 51CTO学堂
+                    - generic [ref=e409]: https://edu.51cto.com › course
+                - generic [ref=e410]:
+                  - generic [ref=e411]: ·
+                  - link "Translate this page" [ref=e412] [cursor=pointer]:
+                    - /url: https://edu.51cto.com/course/16095.html
+                - button "About this result" [ref=e413] [cursor=pointer]:
+                  - img [ref=e416]
+              - generic [ref=e419]:
+                - text: 适合人群：. 0零基础，其他行业转行，开发转行测试，大学生，运维人员工作1-2年想提升测试技术人员. 你将会学到： 1：软件测试基础知识系统学习2：助力小白快速入门3：助力小白 ...
+                - link "Read more" [ref=e420] [cursor=pointer]:
+                  - /url: https://edu.51cto.com/course/16095.html#:~:text=%E9%80%82%E5%90%88%E4%BA%BA%E7%BE%A4%EF%BC%9A,1%EF%BC%9A%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E7%B3%BB%E7%BB%9F%E5%AD%A6%E4%B9%A02%EF%BC%9A%E5%8A%A9%E5%8A%9B%E5%B0%8F%E7%99%BD%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A83%EF%BC%9A%E5%8A%A9%E5%8A%9B%E5%B0%8F%E7%99%BD%E5%BF%AB%E9%80%9F%E6%8B%BF%E5%88%B0offer
+      - navigation [ref=e423]:
+        - heading "Page Navigation" [level=1] [ref=e424]
+        - text: "1"
+        - link "Page 2" [ref=e427] [cursor=pointer]:
+          - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=10&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8tMDegQIKRAE
+          - text: "2"
+        - link "Page 3" [ref=e429] [cursor=pointer]:
+          - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=20&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8tMDegQIKRAG
+          - text: "3"
+        - link "Page 4" [ref=e431] [cursor=pointer]:
+          - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=30&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8tMDegQIKRAI
+          - text: "4"
+        - link "Page 5" [ref=e433] [cursor=pointer]:
+          - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=40&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8tMDegQIKRAK
+          - text: "5"
+        - link "Page 6" [ref=e435] [cursor=pointer]:
+          - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=50&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8tMDegQIKRAM
+          - text: "6"
+        - link "Page 7" [ref=e437] [cursor=pointer]:
+          - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=60&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8tMDegQIKRAO
+          - text: "7"
+        - link "Page 8" [ref=e439] [cursor=pointer]:
+          - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=70&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8tMDegQIKRAQ
+          - text: "8"
+        - heading "Next" [level=2] [ref=e441]:
+          - link "Next" [ref=e442] [cursor=pointer]:
+            - /url: /search?q=%E6%9F%A0%E6%AA%AC%E7%8F%AD&sca_esv=04aa8d85dd72ea04&ei=A0SNaaW3Adug0PEPrb_EwQM&start=10&sa=N&sstk=Af77f_f_QFll-RRmaLoZltVqzNFoDSng8Z2Mg7HwX5q2la7AlgvbuzZIlYdDzJfgFjLElGj8xHrIukjLkRLpqRyZAyMlonRKFbGYSQ&ved=2ahUKEwjlxJzY_NKSAxVbEDQIHa0fMTgQ8NMDegQIKRAS
+            - generic [ref=e444]: Next
+      - navigation
+    - contentinfo [ref=e445]:
+      - heading "Footer Links" [level=1] [ref=e446]
+      - generic [ref=e450]:
+        - generic [ref=e454]:
+          - button "San Francisco-Oakland-San Jose CA, California - From your IP address" [ref=e456] [cursor=pointer]:
+            - generic [ref=e457]: San Francisco-Oakland-San Jose CA, California
+            - generic [ref=e459]:
+              - text: "-"
+              - generic [ref=e460]: From your IP address
+          - text: "-"
+          - button "Update location" [ref=e462] [cursor=pointer]: Update location
+        - generic [ref=e465]:
+          - link "Help" [ref=e466] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
+          - link "Send feedback" [ref=e467] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e468] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en&fg=1
+          - link "Terms" [ref=e469] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en&fg=1

@@ -1,0 +1,221 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e10]:
+        - generic [ref=e12] [cursor=pointer]: 电商项目测试环境专用-请勿破坏其他学员的测试数据
+        - generic [ref=e14] [cursor=pointer]: "[公告] Hello! 所有商品买1送1，点击了解详情!"
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - text: 欢迎来到柠檬班
+          - generic [ref=e17] [cursor=pointer]:
+            - link "登录" [active] [ref=e18]:
+              - /url: javascript:void(0);
+            - text: /
+            - link "注册" [ref=e19]:
+              - /url: /register
+        - generic [ref=e21] [cursor=pointer]: 商城首页
+        - generic [ref=e23] [cursor=pointer]: 我的订单
+        - generic [ref=e25] [cursor=pointer]: 个人中心
+        - link "手机商城" [ref=e27] [cursor=pointer]:
+          - /url: javascript:void(0);
+        - generic [ref=e29] [cursor=pointer]: 购物车(0)
+        - generic [ref=e31] [cursor=pointer]: English
+    - generic [ref=e248]:
+      - generic [ref=e250]:
+        - generic [ref=e251] [cursor=pointer]: 账号登录
+        - generic [ref=e252] [cursor=pointer]: 手机登录
+      - generic [ref=e253]:
+        - textbox "请输入手机号/用户名" [ref=e256]
+        - textbox "请输入密码" [ref=e260]
+        - link "登录" [ref=e262] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - generic [ref=e264]:
+          - text: 登录代表同意
+          - link "《服务条款》" [ref=e265] [cursor=pointer]:
+            - /url: javaScript:void(0)
+          - text: 和
+          - link "《隐私策略》" [ref=e266] [cursor=pointer]:
+            - /url: javaScript:void(0)
+      - generic [ref=e267]:
+        - link "立即注册" [ref=e268] [cursor=pointer]:
+          - /url: /register
+        - link "忘记密码?" [ref=e269] [cursor=pointer]:
+          - /url: /forget-password
+  - generic [ref=e32]:
+    - generic [ref=e34]:
+      - link [ref=e35] [cursor=pointer]:
+        - /url: /
+        - img [ref=e36]
+      - generic [ref=e37]:
+        - link "首页" [ref=e38] [cursor=pointer]:
+          - /url: /
+        - link "商品列表" [ref=e39] [cursor=pointer]:
+          - /url: /list?st=0
+        - link "新品推荐" [ref=e40] [cursor=pointer]:
+          - /url: /list?st=1
+        - link "限时特惠" [ref=e41] [cursor=pointer]:
+          - /url: /special-discount
+        - link "优惠团购" [ref=e42] [cursor=pointer]:
+          - /url: /group-buy
+        - link "秒杀专场" [ref=e43] [cursor=pointer]:
+          - /url: /flash-sale
+        - link "领劵中心" [ref=e44] [cursor=pointer]:
+          - /url: javascript:void(0)
+    - generic [ref=e45]:
+      - generic [ref=e46]: 分类筛选
+      - generic [ref=e47]:
+        - generic [ref=e50] [cursor=pointer]: 食品饮料
+        - generic [ref=e53] [cursor=pointer]: 服饰鞋包
+        - generic [ref=e56] [cursor=pointer]: 美妆护肤
+        - generic [ref=e59] [cursor=pointer]: 运动户外
+        - generic [ref=e62] [cursor=pointer]: 居家餐厨
+        - generic [ref=e65] [cursor=pointer]: 数码周边
+        - generic [ref=e68] [cursor=pointer]: 办公文具
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - text:  
+        - img [ref=e77] [cursor=pointer]
+      - list [ref=e78]:
+        - listitem [ref=e79] [cursor=pointer]:
+          - button [ref=e80]
+    - generic [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]: 热门搜索：
+        - generic [ref=e84]:
+          - generic "12121" [ref=e85] [cursor=pointer]
+          - generic "测试热搜标题" [ref=e86] [cursor=pointer]
+      - generic [ref=e87]:
+        - textbox "请输入商品名称" [ref=e89]
+        - button "搜索" [ref=e90] [cursor=pointer]
+      - generic [ref=e91] [cursor=pointer]: 购物车
+    - generic [ref=e92]:
+      - link [ref=e93] [cursor=pointer]:
+        - /url: /flash-sale
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - generic [ref=e96]: 秒杀专区 精选商品，限时秒杀
+          - link "查看更多 >" [ref=e97] [cursor=pointer]:
+            - /url: /flash-sale
+            - text: 查看更多
+            - generic [ref=e98]: ">"
+        - generic [ref=e102] [cursor=pointer]:
+          - generic [ref=e103]: py48商品名称-1215
+          - generic [ref=e105]:
+            - text: ￥
+            - generic [ref=e106]: "0"
+            - generic [ref=e107]: ".01"
+      - link [ref=e108] [cursor=pointer]:
+        - /url: /list?st=0
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]: 商城热销 口碑好物，无限回购
+          - link "查看更多 >" [ref=e112] [cursor=pointer]:
+            - /url: /list?st=0
+            - text: 查看更多
+            - generic [ref=e113]: ">"
+        - generic [ref=e114]:
+          - generic [ref=e117] [cursor=pointer]:
+            - generic [ref=e118]: 真皮圆筒包
+            - generic [ref=e120]:
+              - text: ￥
+              - generic [ref=e121]: "999"
+              - generic [ref=e122]: ".00"
+          - generic [ref=e125] [cursor=pointer]:
+            - generic [ref=e126]: 绿宝石满钻吊坠项链
+            - generic [ref=e128]:
+              - text: ￥
+              - generic [ref=e129]: "2399"
+              - generic [ref=e130]: ".00"
+          - generic [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: 福临门食用油 精选一级大豆油5升*4植物油
+            - generic [ref=e136]:
+              - text: ￥
+              - generic [ref=e137]: "39"
+              - generic [ref=e138]: ".90"
+          - generic [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: 心形蓝宝石彩宝钻石吊坠项链
+            - generic [ref=e144]:
+              - text: ￥
+              - generic [ref=e145]: "0"
+              - generic [ref=e146]: ".01"
+          - generic [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: 粉色珍珠项链
+            - generic [ref=e152]:
+              - text: ￥
+              - generic [ref=e153]: "345"
+              - generic [ref=e154]: ".00"
+          - generic [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]: 蓝色宝石粉珍珠黄金戒指
+            - generic [ref=e160]:
+              - text: ￥
+              - generic [ref=e161]: "136"
+              - generic [ref=e162]: ".00"
+          - generic [ref=e165] [cursor=pointer]:
+            - generic [ref=e166]: 香港品牌包包女斜挎包2025新款真皮复古手提发财桶单肩水桶包小包
+            - generic [ref=e168]:
+              - text: ￥
+              - generic [ref=e169]: "187"
+              - generic [ref=e170]: ".00"
+          - generic [ref=e173] [cursor=pointer]:
+            - generic [ref=e174]: HA96212
+            - generic [ref=e176]:
+              - text: ￥
+              - generic [ref=e177]: "1"
+              - generic [ref=e178]: ".00"
+          - generic [ref=e181] [cursor=pointer]:
+            - generic [ref=e182]: 凤凰涅槃紫色蓝尾凤凰胸针
+            - generic [ref=e184]:
+              - text: ￥
+              - generic [ref=e185]: "3453"
+              - generic [ref=e186]: ".00"
+          - generic [ref=e189] [cursor=pointer]:
+            - generic [ref=e190]: 苹果
+            - generic [ref=e192]:
+              - text: ￥
+              - generic [ref=e193]: "0"
+              - generic [ref=e194]: ".01"
+          - generic [ref=e197] [cursor=pointer]:
+            - generic [ref=e198]: Icon圆形祖母绿及钻石耳环
+            - generic [ref=e200]:
+              - text: ￥
+              - generic [ref=e201]: "1325"
+              - generic [ref=e202]: ".00"
+          - generic [ref=e205] [cursor=pointer]:
+            - generic [ref=e206]: 蓝宝石钻石戒指
+            - generic [ref=e208]:
+              - text: ￥
+              - generic [ref=e209]: "67"
+              - generic [ref=e210]: ".00"
+  - generic [ref=e211]:
+    - generic [ref=e212]:
+      - generic [ref=e213]:
+        - img [ref=e214]
+        - generic [ref=e215]: 湖南省零檬信息技术有限公司
+        - generic [ref=e216]: 官方网站：http://www.lemonban.com/
+      - generic [ref=e217]:
+        - generic [ref=e220]: 扫码关注我们
+        - generic [ref=e221]:
+          - generic [ref=e222]: 服务保障
+          - generic [ref=e223]:
+            - generic [ref=e224]: 正品保证
+            - generic [ref=e225]: 7天无理由退换
+            - generic [ref=e226]: 7*8小时客户服务
+        - generic [ref=e227]:
+          - generic [ref=e228]: 支付方式
+          - generic [ref=e229]:
+            - generic [ref=e230]: 线上支付
+            - generic [ref=e231]: 货到付款
+            - generic [ref=e232]: 线下付款
+        - generic [ref=e233]:
+          - generic [ref=e234]: 会员服务
+          - generic [ref=e235]:
+            - generic [ref=e236]: 免费注册
+            - generic [ref=e237]: 找回密码
+            - generic [ref=e238]: 个人中心
+        - generic [ref=e239]:
+          - generic [ref=e240]: 物流服务
+          - generic [ref=e241]:
+            - generic [ref=e242]: 商品免邮
+            - generic [ref=e243]: 快递配送
+            - generic [ref=e244]: EMS
+    - generic [ref=e245]: Copyright ©2015-2019 版权所有 湖南省零檬信息技术有限公司 湘ICP备17007107号-2
